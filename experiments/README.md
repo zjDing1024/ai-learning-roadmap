@@ -1,5 +1,9 @@
 # 实验索引
 
+## 2026-11-30：Go 文档问答：单引用约束与分层验收
+
+[无下载复跑](https://github.com/zjDing1024/production-rag-system/blob/df4b970298591cb7951c31423576cbc85c1d215b/experiments/go-one-citation-v1/README.md)：`python -B experiments/go-one-citation-v1/one_source.py --check`。新增可选单来源问答入口。Go 三题实跑六次，宽松与严格解码各 3/3 通过，未观察到提升；两个删证据对照在两臂均在排名前停止。见[当日日报](../daily-learning/2026-11-30/README.md)。
+
 ## 2026-11-29：libcurl 结构化单位与重复引用
 
 [无下载复跑](https://github.com/zjDing1024/production-rag-system/blob/edc6b0657932360f29a126ee5b8265ada03e0a69/experiments/libcurl-typed-units-v1/README.md)：`python -B experiments/libcurl-typed-units-v1/live.py --check`。libcurl 五题配对实际生成十次：文本 0/5 全通过，分字段 3/5；分字段原始数字与单位均正确，但两条因重复引用被拒。两个删证据对照均在排名前停止，未调用模型。见[当日日报](../daily-learning/2026-11-29/README.md)。
