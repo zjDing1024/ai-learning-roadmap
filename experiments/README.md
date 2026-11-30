@@ -1,5 +1,9 @@
 # 实验索引
 
+## 2026-12-01：CPython × SQLite：两条证据的联合验收
+
+[无下载复跑](https://github.com/zjDing1024/production-rag-system/blob/a5b6f1eb613e03494e26c3603626028679a98b62/experiments/sqlite-joint-premises-v1/README.md)：`python -B experiments/sqlite-joint-premises-v1/replay.py --check`。同一道跨库题离线复跑 6 个场景：两条前提齐全时给出结论，另外 5 个停止。已进入上下文的相邻条款仍不能替代所需前提。零模型调用。见[当日日报](../daily-learning/2026-12-01/README.md)。
+
 ## 2026-11-30：Go 文档问答：单引用约束与分层验收
 
 [无下载复跑](https://github.com/zjDing1024/production-rag-system/blob/df4b970298591cb7951c31423576cbc85c1d215b/experiments/go-one-citation-v1/README.md)：`python -B experiments/go-one-citation-v1/one_source.py --check`。新增可选单来源问答入口。Go 三题实跑六次，宽松与严格解码各 3/3 通过，未观察到提升；两个删证据对照在两臂均在排名前停止。见[当日日报](../daily-learning/2026-11-30/README.md)。
