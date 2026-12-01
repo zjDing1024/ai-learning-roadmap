@@ -1,5 +1,9 @@
 # 实验索引
 
+## 2026-12-02：Bash × GNU grep：答案与引用分开验收
+
+[实验与回放](https://github.com/zjDing1024/production-rag-system/blob/6682b025ff272ca44403363fdce6186df424f137/experiments/bash-pipefail-citations-v1/README.md)：`python -B experiments/bash-pipefail-citations-v1/audit.py --check`。同题 9 次真实 CPU 推理：数字、两条引用的归因均为 9/9；离线 7 个场景，1 个放行、6 个停止。同一份上下文中互换两条有效引用，数字仍正确，但归因验收会拒绝。 [精确版本运行记录](2026-12-02-shell-runtime/README.md)；[当日日报](../daily-learning/2026-12-02/README.md)。
+
 ## 2026-12-01：CPython × SQLite：两条证据的联合验收
 
 [无下载复跑](https://github.com/zjDing1024/production-rag-system/blob/a5b6f1eb613e03494e26c3603626028679a98b62/experiments/sqlite-joint-premises-v1/README.md)：`python -B experiments/sqlite-joint-premises-v1/replay.py --check`。同一道跨库题离线复跑 6 个场景：两条前提齐全时给出结论，另外 5 个停止。已进入上下文的相邻条款仍不能替代所需前提。零模型调用。见[当日日报](../daily-learning/2026-12-01/README.md)。

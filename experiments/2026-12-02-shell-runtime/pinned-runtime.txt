@@ -1,0 +1,8 @@
+Linux x86_64
+gcc (Debian 14.2.0-19) 14.2.0
+GNU bash, version 5.3.0(1)-release (x86_64-pc-linux-gnu)
+grep (GNU grep) 3.12
+enabled: status=1 stages=1 0
+enabled-negated: status=0 stages=1 0
+disabled: status=0 stages=1 0
+disabled-negated: status=1 stages=1 0
