@@ -1,0 +1,33 @@
+{
+  "engine": "WeasyPrint",
+  "version": "66.0",
+  "geometry": {
+    "target": {
+      "border_box_css_px": 180.0,
+      "parent_content_css_px": 144.0,
+      "child_content_css_px": 144.0,
+      "horizontal_padding_css_px": [
+        18.0,
+        18.0
+      ]
+    },
+    "content_box_control": {
+      "border_box_css_px": 216.0,
+      "parent_content_css_px": 180.0,
+      "child_content_css_px": 180.0,
+      "horizontal_padding_css_px": [
+        18.0,
+        18.0
+      ]
+    },
+    "local_font_control": {
+      "border_box_css_px": 120.0,
+      "parent_content_css_px": 96.0,
+      "child_content_css_px": 96.0,
+      "horizontal_padding_css_px": [
+        12.0,
+        12.0
+      ]
+    }
+  }
+}

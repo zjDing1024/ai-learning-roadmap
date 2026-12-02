@@ -1,0 +1,50 @@
+{
+  "python": "3.12.16",
+  "packages": {
+    "jsonpatch": "1.33",
+    "jsonpointer": "3.0.0",
+    "Werkzeug": "3.1.3",
+    "MarkupSafe": "3.0.2"
+  },
+  "json_patch": {
+    "distinct_key_control": 3,
+    "patched": {
+      "a~1b": [
+        17,
+        4,
+        8
+      ],
+      "a/b": [
+        3,
+        9
+      ]
+    },
+    "literal_key_index_1": 4
+  },
+  "http_get": [
+    {
+      "if_none_match": null,
+      "status": 200,
+      "etag": "W/\"v7\"",
+      "body_bytes": 21
+    },
+    {
+      "if_none_match": "\"v7\"",
+      "status": 304,
+      "etag": "W/\"v7\"",
+      "body_bytes": 0
+    },
+    {
+      "if_none_match": "W/\"v7\"",
+      "status": 304,
+      "etag": "W/\"v7\"",
+      "body_bytes": 0
+    },
+    {
+      "if_none_match": "\"v8\"",
+      "status": 200,
+      "etag": "W/\"v7\"",
+      "body_bytes": 21
+    }
+  ]
+}

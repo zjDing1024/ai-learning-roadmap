@@ -1,5 +1,9 @@
 # 实验索引
 
+## 2026-12-03：三个领域的双证据 RAG 评测
+
+[冻结实验与复跑](https://github.com/zjDing1024/production-rag-system/blob/cb71d2731a889f8056bff5c6584ea98fd04f11d5/experiments/cross-domain-citations-v1/README.md)：`python -B experiments/cross-domain-citations-v1/audit.py --check`。三道不同领域的新题各跑一次本地 CPU 推理，数字 1/3；引用角色 2/3；完整验收 0/3；离线删证据对照误放行 0/6，同上下文错角色对照误放行 0/3。独立实现实测参考值为 4、304、144 CSS px。 [真值运行核对](2026-12-03-cross-domain-runtime/README.md) · [当日日报](../daily-learning/2026-12-03/README.md)。
+
 ## 2026-12-02：Bash × GNU grep：答案与引用分开验收
 
 [实验与回放](https://github.com/zjDing1024/production-rag-system/blob/6682b025ff272ca44403363fdce6186df424f137/experiments/bash-pipefail-citations-v1/README.md)：`python -B experiments/bash-pipefail-citations-v1/audit.py --check`。同题 9 次真实 CPU 推理：数字、两条引用的归因均为 9/9；离线 7 个场景，1 个放行、6 个停止。同一份上下文中互换两条有效引用，数字仍正确，但归因验收会拒绝。 [精确版本运行记录](2026-12-02-shell-runtime/README.md)；[当日日报](../daily-learning/2026-12-02/README.md)。
