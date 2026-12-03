@@ -1,0 +1,1 @@
+{"python":"3.12.16","python_case":{"answer":7,"integer_square_roots":[1,1,2,3],"running_sums":[1,3,6,10],"without_initial":6},"sqlite":"3.53.1","sqlite_case":{"INNER":{"counts":[3,2,1],"rows":[[1,1,null],[1,1,7],[2,2,0]]},"LEFT":{"counts":[4,2,2],"rows":[[1,1,null],[1,1,7],[2,2,0],[3,null,null]]}}}
