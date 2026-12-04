@@ -1,0 +1,33 @@
+{
+  "official_revision": "922ac98f19a201998dbdae6d7f2887a5258dbdeb",
+  "synthetic_pairs": {
+    "clean": {
+      "answer_em": 1.0,
+      "answer_f1": 1.0,
+      "group_answer_sufficiency_f1": 1.0,
+      "group_support_sufficiency_f1": 1.0,
+      "support_f1": 1.0
+    },
+    "false_flag_with_guess": {
+      "answer_em": 1.0,
+      "answer_f1": 1.0,
+      "group_answer_sufficiency_f1": 1.0,
+      "group_support_sufficiency_f1": 1.0,
+      "support_f1": 1.0
+    },
+    "reversed_support_order": {
+      "answer_em": 1.0,
+      "answer_f1": 1.0,
+      "group_answer_sufficiency_f1": 1.0,
+      "group_support_sufficiency_f1": 1.0,
+      "support_f1": 1.0
+    },
+    "wrong_member_order": {
+      "answer_em": 0.0,
+      "answer_f1": 0.0,
+      "group_answer_sufficiency_f1": 0.0,
+      "group_support_sufficiency_f1": 0.0,
+      "support_f1": 0.0
+    }
+  }
+}

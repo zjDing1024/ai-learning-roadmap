@@ -1,0 +1,11 @@
+{
+  "metrics": {
+    "answer_em": 0.0,
+    "answer_f1": 0.0,
+    "group_answer_sufficiency_f1": 0.0,
+    "group_support_sufficiency_f1": 0.0,
+    "support_f1": 0.0
+  },
+  "official_revision": "922ac98f19a201998dbdae6d7f2887a5258dbdeb",
+  "pairs": 2
+}

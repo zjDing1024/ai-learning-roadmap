@@ -1,5 +1,9 @@
 # 实验索引
 
+## 2026-12-05：MuSiQue 两跳证据与拒答评测
+
+[固定复跑](https://github.com/zjDing1024/production-rag-system/blob/3b00b1d549b7e20bfd8b30bf46741f3f63df686f/experiments/musique-full-paired-v1/README.md)。在冻结的 MuSiQue-Full 两跳 12 组上运行同一 BM25 索引。正例标注证据进入上下文 12/24，双证据同时到齐 2/12；按成员限制候选，无跨成员文段被排序或打包。另用合成检验复现官方评分不能识别带猜测的负例输出。 [官方评分器对照](2026-12-05-musique-scorer/README.md) · [当日日报](../daily-learning/2026-12-05/README.md)。
+
 ## 2026-12-04：共享索引下的证据覆盖与生成验收
 
 [固定实验与复跑](https://github.com/zjDing1024/production-rag-system/blob/41a81a16dbeb1606ffed348f272850ddb0172805/experiments/shared-index-paired-v1/README.md)：`python -B experiments/shared-index-paired-v1/audit.py --check`。共享 BM25 索引 479 段；两道新题的四条必要文段均进入 Top 3 和最终上下文。两组请求完全相同，四次本地 CPU 推理的数字 0/4、引用归因 2/4、完整验收 0/4；这是两题各两次重复，不是四道独立题，未测得补证收益。 [真值核对](2026-12-04-shared-index-runtime/README.md) · [当日日报](../daily-learning/2026-12-04/README.md)。
