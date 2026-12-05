@@ -1,0 +1,16 @@
+{
+  "new_component_ids": 91,
+  "new_component_ids_reused_within_selection": 5,
+  "new_component_question_slots": 96,
+  "new_component_question_slots_matching_old": 6,
+  "new_distinct_candidate_bodies": 1143,
+  "new_pairs": 48,
+  "new_support_slots": 96,
+  "new_support_slots_matching_any_old_candidate": 0,
+  "old_component_ids": 21,
+  "old_distinct_candidate_bodies": 283,
+  "old_new_component_ids_shared": 0,
+  "old_new_distinct_candidate_bodies_shared": 34,
+  "old_new_distinct_component_questions_shared": 3,
+  "old_pairs": 12
+}

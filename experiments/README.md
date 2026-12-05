@@ -1,5 +1,9 @@
 # 实验索引
 
+## 2026-12-06：MuSiQue：第二轮查询的补证与回退
+
+在新冻结的 48 组两跳题上，双证据 12/48 → 13/48，支持段总命中 50/96 → 49/96，额外搜索 94 次。两次回退发生在排序，不是字符截断。只做检索，不据此宣称答案或拒答改善。 [记录](2026-12-06-musique-expansion/README.md)。
+
 ## 2026-12-05：MuSiQue 两跳证据与拒答评测
 
 [固定复跑](https://github.com/zjDing1024/production-rag-system/blob/3b00b1d549b7e20bfd8b30bf46741f3f63df686f/experiments/musique-full-paired-v1/README.md)。在冻结的 MuSiQue-Full 两跳 12 组上运行同一 BM25 索引。正例标注证据进入上下文 12/24，双证据同时到齐 2/12；按成员限制候选，无跨成员文段被排序或打包。另用合成检验复现官方评分不能识别带猜测的负例输出。 [官方评分器对照](2026-12-05-musique-scorer/README.md) · [当日日报](../daily-learning/2026-12-05/README.md)。
