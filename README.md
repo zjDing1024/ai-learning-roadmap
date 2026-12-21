@@ -1,5 +1,9 @@
 # AI Learning Roadmap
 
+## 2026-12-20：同名古籍的年份与出处
+
+区分馆藏、时间角色和分歧；[当日记录](daily-learning/2026-12-20/README.md)。
+
 ## 2026-12-19：SQLite WAL 实测跨页版本切换
 
 同一批 ID 在混读后可能出现假一致；真实版本标记让流程停止。[当日记录](daily-learning/2026-12-19/README.md)。
