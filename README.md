@@ -1,5 +1,9 @@
 # AI Learning Roadmap
 
+## 2026-12-22：论文版本门集成到只读 Agent
+
+8 个端到端固定场景通过，整套本地工作流 406 项测试通过。 [日报](daily-learning/2026-12-22/README.md)。
+
 ## 2026-12-21：图号正确，引用仍可能错版
 
 [MuSiQue 版本对照](daily-learning/2026-12-21/README.md)：绑定正文版本和 PDF 页码。
