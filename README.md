@@ -1,5 +1,9 @@
 # AI Learning Roadmap
 
+## 2026-12-21：图号正确，引用仍可能错版
+
+[MuSiQue 版本对照](daily-learning/2026-12-21/README.md)：绑定正文版本和 PDF 页码。
+
 ## 2026-12-20：同名古籍的年份与出处
 
 区分馆藏、时间角色和分歧；[当日记录](daily-learning/2026-12-20/README.md)。
