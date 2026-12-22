@@ -1,5 +1,9 @@
 # AI Learning Roadmap
 
+## 2026-12-23：SQLite WAL 与 Agent 发布整合
+
+10 个实际数据库场景，4 个发布、6 个停止；416 项本地工作流测试通过。[日报](daily-learning/2026-12-23/README.md)。
+
 ## 2026-12-22：论文版本门集成到只读 Agent
 
 8 个端到端固定场景通过，整套本地工作流 406 项测试通过。 [日报](daily-learning/2026-12-22/README.md)。
