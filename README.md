@@ -1,5 +1,9 @@
 # AI Learning Roadmap
 
+## 2026-12-24：论文数值迁移与临发布写入
+
+10 个 WAL 场景，423 项本地测试；已渲染不等于已发布。[日报](daily-learning/2026-12-24/README.md)。
+
 ## 2026-12-23：SQLite WAL 与 Agent 发布整合
 
 10 个实际数据库场景，4 个发布、6 个停止；416 项本地工作流测试通过。[日报](daily-learning/2026-12-23/README.md)。
