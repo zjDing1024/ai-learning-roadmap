@@ -1,5 +1,9 @@
 # AI Learning Roadmap
 
+## 2026-12-25：干净检出与 WAL 发布验收
+
+三种真实 SQLite 决策，一个离线入口；定位并修复 CRLF 导致的回执假失败。[日报](daily-learning/2026-12-25/README.md)。
+
 ## 2026-12-24：论文数值迁移与临发布写入
 
 10 个 WAL 场景，423 项本地测试；已渲染不等于已发布。[日报](daily-learning/2026-12-24/README.md)。
